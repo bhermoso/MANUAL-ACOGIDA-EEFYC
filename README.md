@@ -8,4 +8,4 @@ Versión navegable del **Manual de acogida para Enfermeras Especialistas en Enfe
 
 La página (`index.html`) abre con una comparativa entre el documento modelo y esta versión, y sigue con el manual completo por bloques y anexos.
 
-Web: https://bhermoso.github.io/manual-acogida-eefyc/
+Web: https://bhermoso.github.io/MANUAL-ACOGIDA-EEFYC/
